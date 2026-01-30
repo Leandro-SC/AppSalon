@@ -1,0 +1,21 @@
+{
+    "name": "marketing/app-salon",
+    "description": "Proyecto web para barberias",
+    "autoload": {
+        "psr-4": {
+        "MVC\\": "mvc/",
+      "Controllers\\": "controllers/",
+      "Model\\": "models/"
+
+        }
+    },
+    "authors": [
+        {
+            "name": "LeitoSilvaC",
+            "email": "65784692+Leandro-SC@users.noreply.github.com"
+        }
+    ],
+    "require": {
+         "phpmailer/phpmailer": "^6.5"
+    }
+}
